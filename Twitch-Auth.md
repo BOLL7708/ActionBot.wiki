@@ -34,5 +34,5 @@ TODO: FAKE RESPONSE
 ```
 
 [tools]: ../prerequisites#tools
-[client]: ../prerequisites#mandatory
+[client]: ../Prerequisites#mandatory-software
 [config]: ../config
