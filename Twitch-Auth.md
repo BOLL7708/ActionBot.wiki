@@ -33,6 +33,6 @@ Navigate to the folder that contains [Twitch OAuth][tools]. You should also have
 TODO: FAKE RESPONSE
 ```
 
-[tools]: ../prerequisites#tools
-[client]: ../Prerequisites#mandatory-software
-[config]: ../config
+[tools]: ../wiki/prerequisites#tools
+[client]: ../wiki/Prerequisites#mandatory-software
+[config]: ../wiki/config
