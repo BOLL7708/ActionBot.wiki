@@ -9,6 +9,7 @@ For the elevator pitch and succinct description, check out the [readme][readme] 
 ## Setup
 1. [Prerequisites](prerequisites) - Install all of this before starting to configure the widget.
 2. [Twitch Auth](twitch_auth) - Acquire refresh and access tokens for using Twitch features.
+3. [Setting up tools](tool_setting) - Need to set up tools before editing your settings.
 
 ## Features
 1. Stuff
