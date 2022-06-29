@@ -34,5 +34,5 @@ TODO: FAKE RESPONSE
 ```
 
 [tools]: ../wiki/prerequisites#tools
-[client]: ../wiki/Prerequisites#mandatory-software
+[client]: https://github.com/jeppevinkel/twitch-oauth#usage
 [config]: ../wiki/config
