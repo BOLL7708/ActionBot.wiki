@@ -37,7 +37,7 @@ Fill in values in the files listed below, some are API keys and IDs you will nee
 
 
 [Tools]:prerequisites#tools
-[nodejs]: https://nodejs.org/
-[vsc]: https://code.visualstudio.com/
-[xampp]: https://www.apachefriends.org/index.html
-[powershell]: https://github.com/PowerShell/PowerShell
+[nodejs]:https://nodejs.org/
+[vsc]:https://code.visualstudio.com/
+[xampp]:https://www.apachefriends.org/index.html
+[powershell]:https://github.com/PowerShell/PowerShell
