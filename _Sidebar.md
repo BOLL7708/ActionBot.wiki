@@ -3,6 +3,8 @@
   * [Environment Setup (WIP)](Environment-Setup)
 * [Twitch Auth](Twitch-Auth)
 * [Google Cloud Platform Text-to-Speech (WIP)](Google-Cloud-Platform-Text-to-Speech)
+* [Steam Web API](Steam-Web-API)
+* [OBS Studio](OBS-Studio)
 * [Streaming Widget Wiki](Streaming-Widget-Wiki)
   * [Actions (WIP)](Actions-(WIP))
   * [Presets](Presets)
