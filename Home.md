@@ -8,8 +8,12 @@ For the elevator pitch and succinct description, check out the [readme][readme] 
 
 ## Setup
 1. [Prerequisites](prerequisites) - Install all of this before starting to configure the widget.
-2. [Twitch Auth](Twitch-Auth) - Acquire refresh and access tokens for using Twitch features.
-3. [Setting up environment](Environment-Setup) - Need to set up tools before editing your settings.
+2. [Setting up environment](Environment-Setup) - Need to set up tools before editing your settings.
+
+### API Keys
+1. [Twitch Auth](Twitch-Auth) - Acquire refresh and access tokens for using Twitch features.
+2. [Google Cloud Platform Text-to-Speech](Google-Cloud-Platform-Text-to-Speech)
+3. [Steam Web API](Steam-Web-API)
 
 ## Features
 1. Stuff
