@@ -1,10 +1,10 @@
-##Node.JS and TypeScript
+## Node.JS and TypeScript
 
 1. Install [Node.JS](nodejs)
 2. Open up Command Prompt
 3. Type `npm install -g typescript` and `Enter`
 
-##PHP and Streaming Widget
+## PHP and Streaming Widget
 
 1. Install [XAMPP](xampp)
 2. Run `XAMPP Control Panel` as administrator and register Apache to run as a service by checking the checkbox on the left side, meaning it will be running at all times. If you don't do this you will have to launch it manually when you want to use the widget.
@@ -19,7 +19,7 @@
 If you did all of this correctly, you can check it by openning [this page](http://localhost/streaming_widget/) with web browser and press F12. There should be something happens in the console.
 
 
-##Visual Studio Code
+## Visual Studio Code
 
 1. Install [Visual Studio Code](vsc)
 2. Launch Code and run `File > Open Folder...` and locate the root of the streaming widget folder, something you set up in the previous section.
