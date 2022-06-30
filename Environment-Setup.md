@@ -16,7 +16,7 @@
 8. Run `_first_run.ps1`. e.g. `C:\xampp\htdocs\streaming_widget\_first_run.ps1`
 
 
-If you did all of this correctly, you can check it by openning [this page](http://localhost/streaming_widget/) with web browser and press F12. There should be something happens in the console.
+If you did all of these steps correctly, you can check it by openning [this page](http://localhost/streaming_widget/) with web browser and press F12. There should be something happens in the console.
 
 
 ## Visual Studio Code
