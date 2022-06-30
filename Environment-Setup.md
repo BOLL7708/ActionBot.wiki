@@ -28,10 +28,12 @@ If you did all of this correctly, you can check it by openning [this page](http:
 
 Now any time you launch `Code` in this folder it should automatically run the `TypeScript Compiler` in watch mode, meaning it will build your files every time a change is applied, including editing the config.
 
+
 Fill in values in the files listed below, some are API keys and IDs you will need to acquire, see details about that in the next sections.
 
-*need to update*
-
+  1. `_configs/config.php`
+  2. `src/_configs/config.ts`
+  3. `src/_data/!keys.ts`
 
 
 [Tools]:prerequisites#tools
