@@ -3,4 +3,4 @@
 3. Open the settings for the plugin in the OBS application: `Tools > WebSockets Server Settings`
 4. Check `Enable WebSockets Server` and `Enable authentication` if needed.
 5. Supply a password which you also copy into the config for this widget.
-
+6. Add `http://localhost/streaming_widget/` as `Browser Source` in OBS.
