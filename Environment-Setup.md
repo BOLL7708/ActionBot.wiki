@@ -10,7 +10,7 @@
 2. Run `XAMPP Control Panel` as administrator and register Apache to run as a service by checking the checkbox on the left side, meaning it will be running at all times. If you don't do this you will have to launch it manually when you want to use the widget.
 3. Locate the `/xampp/htdocs/` as that is where we will put the widget files. e.g. `C:\xampp\htdocs\streaming_widget\[All of files in repository]` 
 4. Install [PowerShell](powershell)
-5. Open PowerShell (6 or higher) - It's not the PowerShell that come with Windows 10. There should be numbers like this: `PowerShell 7 (x64)`
+5. Open PowerShell (6 or higher) - It's not the PowerShell that comes with Windows 10. There should be numbers like this: `PowerShell 7 (x64)`
 6. Use `cd` to locate the PowerShell directory where Streaming Widget you put. e.g. `cd C:\xampp\htdocs\streaming_widget`
 7. Execute `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` to temporarily allow execution of downloaded scripts, it will only work in the shell you run it in and reset when closed.
 8. Run `_first_run.ps1`. e.g. `C:\xampp\htdocs\streaming_widget\_first_run.ps1`
