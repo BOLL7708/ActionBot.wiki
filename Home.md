@@ -9,6 +9,7 @@ For the elevator pitch and succinct description, check out the [readme][readme] 
 ## Setup
 1. [Prerequisites](prerequisites) - Install all of this before starting to configure the widget.
 2. [Setting up environment](Environment-Setup) - Need to set up tools before editing your settings.
+3. [OBS Studio](OBS-Studio)
 
 ### API Keys
 1. [Twitch Auth](Twitch-Auth) - Acquire refresh and access tokens for using Twitch features.
