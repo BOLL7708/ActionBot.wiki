@@ -8,5 +8,6 @@
   * [Steam Web API](Steam-Web-API)
 * [Streaming Widget Wiki](Streaming-Widget-Wiki)
   * [Actions (WIP)](Actions-(WIP))
+  * [Config (WIP)](Config)
   * [Presets](Presets)
   * [Structure](Structure)
