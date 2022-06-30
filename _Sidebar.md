@@ -2,7 +2,7 @@
 
 ##  Setup
 > * [Prerequisites](Prerequisites)
-> * [Environment Setup (WIP)](Environment-Setup)
+> * [Environment Setup](Environment-Setup)
 > * [OBS Studio](OBS-Studio)
 > ### API Keys
 >>    * [Twitch Auth](Twitch-Auth)
