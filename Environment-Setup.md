@@ -2,7 +2,7 @@
 
 1. Install [Node.JS](https://nodejs.org/)
 2. Open up Command Prompt
-3. Type `npm install -g typescript` and `Enter`
+3. Type `npm install -g typescript` and press `Enter`
 
 ## PHP and Streaming Widget
 
