@@ -1,6 +1,6 @@
 * [Home](./)
-* [Prerequisites](Prerequisites)
 * Setup
+  * [Prerequisites](Prerequisites)
   * [Environment Setup (WIP)](Environment-Setup)
   * [OBS Studio](OBS-Studio)
   * API Keys
