@@ -12,6 +12,8 @@ A majority of the project is written in TypeScript, this needs to be transpiled 
 2. [Visual Studio Code][vsc] (or equivalent alternative) - An IDE that we will edit configs with and which builds TypeScript.
 3. Clone or download [this repository][repo] - The master branch is usually the last stable release.
 4. Clone or download [Twitch OAuth][auth] - Jeppe's Twitch Authenticator that we will use to get tokens for Twitch features like chat, rewards and category.
+5. [PowerShell][powershell]
+
 ## Optional Software
 
 ### Recommended Tools
@@ -41,4 +43,4 @@ Note: Be sure to put them in a place you want to keep them in before running the
 [vsc]: https://code.visualstudio.com/
 [repo]: https://github.com/BOLL7708/streaming_widget.git
 [auth]: https://github.com/jeppevinkel/twitch-oauth.git
-
+[powershell]: https://github.com/PowerShell/PowerShell
