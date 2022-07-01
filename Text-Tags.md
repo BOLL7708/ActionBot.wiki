@@ -11,7 +11,7 @@ These tags are available if a user triggered the event and relate to the user th
 
 * `%userName` The user's display name with case intact.
 * `%userTag` The user's username as a user tag.
-* `%userInput` The user's input.
+* `%userInput` The user's input, from reward or chat.
 * `%userNumber` The user's input parsed to number or NaN if it wasn't a number.
 * `%userWord` The user's input truncated to the first word.
 * `%userBits` The user's cheered bit amount.
