@@ -14,3 +14,4 @@
 >  * [Config (WIP)](Config)
 >  * [Presets](Presets)
 >  * [Structure](Structure)
+>  * [Text Tags](Text-Tags)
