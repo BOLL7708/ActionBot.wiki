@@ -1,5 +1,5 @@
 For many of the strings used in the events, there will be automatic replacement of a range of tags.  
-If you bump into a string where you want to use a tag and it doesn't work, please report [an issue](https://github.com/BOLL7708/streaming_widget/issues).
+If you bump into a string where you want to use a tag and it doesn't work, please report an issue. 
 
 # How to Use
 In a string, insert any of the tags listed below, e.g. `%targetName is playing %targetGame!` or `%userName cheered: %userBits!`.
