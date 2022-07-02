@@ -9,6 +9,7 @@ In a string, insert any of the tags listed below, e.g. `%targetName is playing %
 ## User
 These tags are available if a user triggered the event and relate to the user that did said triggering:
 
+* `%userLogin` The user's login name, all lower caps.
 * `%userName` The user's display name with case intact.
 * `%userTag` The user's username as a user tag.
 * `%userInput` The user's input, from reward or chat.
@@ -33,6 +34,7 @@ These tags are availalbe If there currently is a Steam game that is played:
 ## Target
 These tags are available if a target is detected, which means there's a valid Twitch account either as a user @tag, a channel link or just the first word in the input:
 
+* `%targetLogin` The target's login name, all lower caps.
 * `%targetName` The target's display name with case intact.
 * `%targetTag` The target's username as a tag.
 * `%targetGame` The target's last played game on Twitch.
