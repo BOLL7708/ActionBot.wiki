@@ -23,9 +23,6 @@ The main way to add functionality to the project is by writing a module. These a
 3. If the module is non-static, add a property for it in `./src/modules_singleton.ts`, e.g:
     ```ts
     class ModulesSingleton {
-        /**
-         * Optional: My module allows for this and that to happen!
-         */
         public yourModule = new YourModule()
     }
     ```
@@ -47,9 +44,12 @@ To allow for an end user to trigger things in your module, we need to add an act
 2. Add the property for this config to the main event interface in `./src/interfaces/iactions.ts`. Add your config as a property to `IActions` and make it optional, e.g:
     ```ts
     interface IActions {
+        /**
+         * Optional: My module allows for this and that to happen!
+         */
         yourConfig?: IYourConfig
         // or
-        yourConfigWithIncrementalRewardSupport: IYourConfig|IYourConfig[]
+        yourConfigWithIncrementalRewardSupport?: IYourConfig|IYourConfig[]
     }
     ```
 3. Create an action callback builder in `./src/actions.ts`, the builder can take a few parameters that are supplied to all actions when executed, e.g:
