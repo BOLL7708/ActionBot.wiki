@@ -2,6 +2,8 @@
 
 This is a small wiki to describe how to develop for this project, instructions on how to use the widget are here: [Streaming Widget Wiki](https://github.com/BOLL7708/streaming_widget_wiki/wiki)
 
+This will be updated at the same time as the `develop` branch, so it might actually be ahead of the `master` branch.
+
 ## Code Structures
 
 ### Singletons
@@ -21,8 +23,10 @@ The main way to add functionality to the project is by writing a module. These a
 3. If the module is non-static, add a property for it in `./src/modules_singleton.ts`, e.g:
     ```ts
     class ModulesSingleton {
+        /**
+         * Optional: My module allows for this and that to happen!
+         */
         public yourModule = new YourModule()
-        ...
     }
     ```
 This should mean your module is now ready to be interacted with by other code.
@@ -32,7 +36,7 @@ To allow for an end user to trigger things in your module, we need to add an act
 1. Add a new interface for your module by creating a new file in `./src/interfaces/`, in it we will add at least a config interface, which will be the object to setup to run the module, e.g:
     ```ts
     interface IYourConfig {
-        // Mandator parameters
+        // Mandatory parameters
         setupParam1: string
         setupParam2: number
         // Optional parameters
@@ -40,16 +44,12 @@ To allow for an end user to trigger things in your module, we need to add an act
         optionalSetupParam2?: { [key: string]: string }
     }
     ```
-2. Add the property for this config to the main event interface in `./src/interfaces/ievents.ts`. Add your config as a property to `IEvent.actions` and make it optional, e.g:
+2. Add the property for this config to the main event interface in `./src/interfaces/iactions.ts`. Add your config as a property to `IActions` and make it optional, e.g:
     ```ts
-    interface IEvent {
-        actions: {
-            yourConfig?: IYourConfig
-            // or
-            yourConfigWithIncrementalRewardSupport: IYourConfig|IYourConfig[]
-            ...
-        }
-        ...
+    interface IActions {
+        yourConfig?: IYourConfig
+        // or
+        yourConfigWithIncrementalRewardSupport: IYourConfig|IYourConfig[]
     }
     ```
 3. Create an action callback builder in `./src/actions.ts`, the builder can take a few parameters that are supplied to all actions when executed, e.g:
@@ -92,19 +92,16 @@ To allow for an end user to trigger things in your module, we need to add an act
 5. If you want to see it logged, add something to notify that your new action has been registered in a callback, also in `Actions.buildActionCallback()`, e.g:
     ```ts
     Utils.logWithBold(
-        ...
+        // Other lines above
         +(yourCallback?'😁':'') // Will add the emoji if callback is set
-        ...
     )
     ```
 6. Finally, add the execution of the callback if it exists, this is done in a separate callback that this builds. It's callbacks in callbacks, hurray! See the bottom of `Actions.buildActionCallback()` and add your callback, e.g:
     ```ts
     return async (user: IActionUser, index?: number, msg?: ITwitchPubsubRewardMessage) => {
-        ...
         // Runs your module callback
         if(yourCallback) yourCallback(user) 
         // Alternatively with the index, if it supports incremental rewards
         if(yourCallback) yourCallback(user, index) 
-        ...
     }
     ```
