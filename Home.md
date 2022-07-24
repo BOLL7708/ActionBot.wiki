@@ -58,50 +58,43 @@ To allow for an end user to trigger things in your module, we need to add an act
         config: IYourConfig|undefined,
         key: string // Optional input in case you need to know the key
     ): ITwitchActionCallback|undefined {
-        if(config) return (user: IActionUser) => {
-            // If your module needs to have an instance
-            const modules = ModulesSingleton.getInstance()
-            modules.yourModule.yourPublicFunction(singleConfig, user, key) // user and key are additional data that can be useful
-
-            // If your module is all static functions
-            YourModule.yourPublicStaticFunction(singleConfig)
-        }
-    }
-    ```
-    There are a few more considerations if your action supports the incremental reward type. It's fairly specialized, but here is an example:
-    ```ts
-    public static buildYourIncrementalCallback(
-        config: IYourConfig|IYourConfig[]|undefined, // Note array type
-    ): ITwitchActionCallback|undefined {
-        if(config) return (user: IActionUser, index?: number) => { // Note index
-            const singleConfig = Utils.randomOrSpecificFromArray(config, index) // Random if index is undefined
-            if(singleConfig) {
+        if(config) return {
+            tag: '😀',
+            description: 'What does this action do?',
+            call: (user: IActionUser) => {
+                // If your module needs to have an instance
                 const modules = ModulesSingleton.getInstance()
-                modules.yourModule.yourPublicFunction(singleConfig)
-                // or
+                modules.yourModule.yourPublicFunction(singleConfig, user, key) // user and key are additional data that can be useful
+
+                // If your module is all static functions
                 YourModule.yourPublicStaticFunction(singleConfig)
             }
         }
     }
     ```
-4. Use your build to build a callback in `Actions.buildActionCallback()`, add a property for your action, e.g:
+    There are a few more considerations if your action supports the incremental reward type. It's fairly specialized, but here is an example. This also shows how to use asynchronous functions inside the action callback:
+    ```ts
+    public static buildYourIncrementalCallback(
+        config: IYourConfig|IYourConfig[]|undefined, // Note array type
+    ): ITwitchActionCallback|undefined {
+        if(config) return {
+            tag: '😁',
+            description: 'What does this action do?',
+            call: async (user: IActionUser, index?: number) => { // Note index
+                const singleConfig = Utils.randomOrSpecificFromArray(config, index) // Random if index is undefined
+                if(singleConfig) {
+                    const modules = ModulesSingleton.getInstance()
+                    await modules.yourModule.yourPublicAsyncFunction(singleConfig)
+                    // or
+                    YourModule.yourPublicStaticFunction(singleConfig)
+                }
+            }
+        }
+    }
+    ```
+4. Finally use your builder to build a callback in `Actions.buildActionCallback()`, and push your action onto the stack, e.g:
     ```ts
     // The actions come from the triggered IEvent, the key is something to use if you need it.
-    const yourCallback = this.buildYourCallback(actions?.yourConfig, key)
-    ```
-5. If you want to see it logged, add something to notify that your new action has been registered in a callback, also in `Actions.buildActionCallback()`, e.g:
-    ```ts
-    Utils.logWithBold(
-        // Other lines above
-        +(yourCallback?'😁':'') // Will add the emoji if callback is set
-    )
-    ```
-6. Finally, add the execution of the callback if it exists, this is done in a separate callback that this builds. It's callbacks in callbacks, hurray! See the bottom of `Actions.buildActionCallback()` and add your callback, e.g:
-    ```ts
-    return async (user: IActionUser, index?: number, msg?: ITwitchPubsubRewardMessage) => {
-        // Runs your module callback
-        if(yourCallback) yourCallback(user) 
-        // Alternatively with the index, if it supports incremental rewards
-        if(yourCallback) yourCallback(user, index) 
-    }
+    // There are more values that can be used in the builder, check others for reference.
+    stack.pushIfExists(this.buildYourCallback(actions?.yourConfig, key))
     ```
