@@ -30,9 +30,9 @@ This should mean your module is now ready to be interacted with by other code.
 
 ## Actions
 To allow for an end user to trigger things in your module, we need to add an action for it, this can then be set up in the config by the user. This is a multi-step process:
-1. Add a new interface for your module by creating a new file in `./src/interfaces/`, in it we will add at least a config interface, which will be the object to setup to run the module, e.g:
+1. Add a new interface for your module by appending `./src/interfaces/iactions.ts`, this is what we setup in the event to trigger this action, e.g:
     ```ts
-    interface IYourConfig {
+    interface IYourAction {
         // Mandatory parameters
         setupParam1: string
         setupParam2: number
@@ -41,7 +41,7 @@ To allow for an end user to trigger things in your module, we need to add an act
         optionalSetupParam2?: { [key: string]: string }
     }
     ```
-2. Add the property for this config to the main event interface in `./src/interfaces/iactions.ts`. Add your config as a property to `IActions` and make it optional, e.g:
+2. Add the property for this action to the main event interface in `./src/interfaces/iactions.ts`, meaning `IActions`, and make it optional, e.g:
     ```ts
     interface IActions {
         /**
